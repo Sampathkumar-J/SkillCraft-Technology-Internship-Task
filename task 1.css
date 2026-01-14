@@ -1,0 +1,240 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+    
+html {
+    scroll-behavior: smooth;       /* smooth scroll */
+    scroll-padding-top: 80px;      /* navbar heightக்கு சுமார் அளவு */
+}
+
+    
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  scroll-behavior: smooth;
+}
+.body{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.side-navbar{
+    
+    background-color: #1d232c;
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: -60%;
+    padding: 20px;
+    color: white;
+    transition: 0.4s ease;
+    z-index: 2000;
+    
+}
+.nav-bar{
+    display: flex;
+    position: fixed;
+    justify-content: space-around;
+    align-items: center;
+    background: #3f696e;
+    padding: 10px;
+    width: 100%;
+    transition: background 0.3s ease;
+    z-index: 1000;
+}
+.nav-bar.scrolled{
+    background-color: rgb(232, 232, 240);
+    color: rgb(2, 1, 1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.navbar-links{
+    display: flex;
+    column-gap: 20px;
+    
+    
+}
+.navbar-link a{
+display: flex;
+text-decoration: none;
+color: rgb(171, 189, 209);
+font-weight: bolder;
+}
+.navbar-link a:hover{
+    
+    color: rgb(160, 84, 84);
+    text-shadow: 5px;
+    
+    transition: 0.4s ease;
+    transform: translateY(5px);
+}
+
+
+.apply-btn button{
+    font-family: "Poppins", sans-serif;
+    font-weight: bolder;
+    border-radius: 8px;
+    padding: 5px 10px;
+    outline: none;
+    border: none;
+    background-color: rgb(128, 83, 83);
+    color: white;
+    margin: 10px;
+    
+}
+.apply-btn2 button{
+    font-family: "Poppins", sans-serif;
+    font-weight: bolder;
+    border-radius: 8px;
+    padding: 5px 10px;
+    outline: none;
+    border: none;
+    background-color: rgb(124, 126, 44);
+    color: white;
+    margin: 10px;
+    
+}
+.apply-btn button:hover{
+    transition: background 0.3s ease;
+    transform: translateY(5px);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    cursor: pointer;
+    background-color: rgb(145, 24, 24);
+    color: white;
+    font-weight: bold;
+}
+.apply-btn2 button:hover{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    transition: background 0.3s ease;
+    transform: translateY(5px);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    cursor: pointer;
+    background-color: rgb(145, 24, 24);
+    color: white;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.sec1 div {
+    font-weight: bolder;
+    font-size:x-large;   
+}
+.h22{
+    padding-top: 8%;
+}
+
+.sec1 p{
+    color: rgb(109, 109, 100);
+    font-style: normal;
+    font-weight: lighter;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+}
+
+.para{
+    max-width: 40%;
+}
+
+.sec2 {
+    display: flex;
+    justify-content: space-around;
+    margin: 10px;
+}
+#about-us{
+    background-color: aqua;
+    text-align: center;
+    padding: 20px;
+}
+.about {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+#qls{
+    padding: 20px;
+}
+.ql{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.ql p{
+    padding-bottom: 5px;
+    
+}
+.ql p:hover{
+    cursor: pointer;
+    transition: background 0.3s ease;
+    transform: translateY(5px); 
+}
+.skill{
+    padding-left: 5px;
+    margin-bottom: 20px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    display: flex;
+}
+#skills{
+    padding: 20px;
+    background-color:beige;
+    margin-bottom: 10px;
+}
+.menu-toggle {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+    color: white;
+}
+.brands{
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.side-img img{
+    width: 300px;
+    position:absolute;
+    left: 70%;
+    bottom: 40%;
+}
+.menu-toggle{
+    color: #1d232c;
+}
+
+
+
+@media (max-width:768px){
+    .navbar-links {
+        display: none;
+        flex-direction: column;
+        background: #3f696e;
+        position: absolute;
+        top: 60px;
+        right: 10px;
+        padding: 10px;
+        border-radius: 8px;
+        
+    }
+   
+    .navbar-links.active {
+        display: flex;
+        
+    }
+    .menu-toggle {
+        display: block;
+    }
+    #home{
+        display: none;
+    }
+    #skills{
+        padding-top: 100px;
+    }
+
+}
